@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "38e8e401a324e8ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "07cc8479435fb697",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d8bccc8fb4ec872",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OverTheWire/Krypton/Krypton Credentianls Table.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Krypton Credentianls Table"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6b2383390660831a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9461cfdc25c82dee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73c7dbf1c86436f5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0c32903548c9f4c6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0a1aaa3df570ee3c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "daaf6b2d5e4b4efb",
+    "type": "split",
+    "children": [
+      {
+        "id": "cd86772da26cfbd6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e94d089175a2b329",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Natas Walkthrough/Natas 1 ➡ 2 Walkthrough.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Natas 1 ➡ 2 Walkthrough"
+            }
+          },
+          {
+            "id": "e03d04d5a91b2755",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3cd75f9fb85b530f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "08278bbd03b726e0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-table-editor:Open Markdown Table Editor": false
+    }
+  },
+  "active": "73c7dbf1c86436f5",
+  "lastOpenFiles": [
+    "README.md",
+    "OverTheWire/Krypton/Krypton Walkthrough/Krypton 1 → 2 Walkthrough.md",
+    "Unconfirmed 549523.crdownload",
+    "OverTheWire/Krypton/Krypton Walkthrough/Krypton 0 → 1 Walkthrough.md",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 main.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 readme.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 ls.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 cd.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 output.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 input.png",
+    "Pasted image 20251105130902.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 recipe.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 cat krypton2.png",
+    "Krypton 1 → 2.md",
+    "OverTheWire/Krypton/Krypton Credentianls Table.md",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 shell.png",
+    "OverTheWire/Krypton/README.md",
+    "OverTheWire/Natas/README.md",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures",
+    "SmashTheStack",
+    "Krypton/Krypton Credentianls Table.md",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 0 pictures",
+    "OverTheWire/Krypton/Screenshots Krypton",
+    "OverTheWire/Krypton/Krypton Walkthrough",
+    "OverTheWire/Krypton",
+    "OverTheWire/Leviathan/Leviathan Credentials Table.md",
+    "OverTheWire/Leviathan",
+    "OverTheWire/Natas/Screenshots Natas/Natas 9 pictures",
+    "OverTheWire/Natas/Screenshots Natas/Natas 8 pictures",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 9 → 10 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 8 → 9 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 7 → 8 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 6 → 7 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 5 → 6 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 4 → 5 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 3 → 4 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 27 → 28 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 26 → 27 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 25 → 26 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 24 → 25 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 23 → 24 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 22 → 23 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 21 → 22 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 20 → 21 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 2 → 3 Walkthrough.md",
+    "OverTheWire/Natas/Natas Walkthrough/Natas 19 → 20 Walkthrough.md"
+  ]
+}

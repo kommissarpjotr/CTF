@@ -1,0 +1,12 @@
+{
+  "cssTheme": "Minimal-Purple",
+  "accentColor": "#690069",
+  "nativeMenus": false,
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "Inter",
+  "baseFontSizeAction": false,
+  "theme": "obsidian",
+  "showRibbon": true,
+  "showViewHeader": true
+}

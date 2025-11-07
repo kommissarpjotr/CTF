@@ -1,0 +1,53 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiTriangleAlert",
+      "LiTable",
+      "LiCode",
+      "LiCamera",
+      "LiList"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "bandit-creds-main/Credentials Table.md": "LiTable",
+  "RNG/Burp Browser Fix.md": "LiTriangleAlert",
+  "SmashTheStack/Blowfish/Blowfish Credentials Table.md": "LiTable",
+  "RNG/Cheatsheets/Security+ Cheatsheet.md": "LiList",
+  "RNG/Cheatsheets": "LiList",
+  "OverTheWire/Natas/Credentials Table.md": "LiTable",
+  "OverTheWire/Natas/README.md": "LiTriangleAlert",
+  "OverTheWire/Natas/Screenshots Natas": "LiCamera",
+  "OverTheWire/Natas/Scripts": "LiCode",
+  "OverTheWire/Bandit/Bandit Credentials Table.md": "LiTable",
+  "OverTheWire/Krypton/Krypton Walkthrough": "LiList",
+  "OverTheWire/Krypton/Screenshots Krypton": "LiCamera",
+  "OverTheWire/Krypton/Krypton Credentianls Table.md": "LiTable",
+  "OverTheWire/Krypton/README.md": "LiTriangleAlert",
+  "OverTheWire/Leviathan/Leviathan Credentials Table.md": "LiTable",
+  "README.md": "LiTriangleAlert"
+}

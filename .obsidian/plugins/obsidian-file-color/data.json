@@ -1,0 +1,162 @@
+{
+  "cascadeColors": true,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "qY_vBbl_RXCW86KBqklbx",
+      "name": "gre",
+      "value": "#006500"
+    },
+    {
+      "id": "FHQdnkoO1qzhCT8e_dkbI",
+      "name": "cya",
+      "value": "#0fb3ff"
+    },
+    {
+      "id": "FbeFGXW1LzKYwusDGPEjA",
+      "name": "blu",
+      "value": "#3030ff"
+    },
+    {
+      "id": "nfdkU9KIJwes3pJeLjfQr",
+      "name": "red",
+      "value": "#bb2200"
+    },
+    {
+      "id": "OrczxqqSih9-iGkKDUsmT",
+      "name": "yel",
+      "value": "#fccd11"
+    },
+    {
+      "id": "CTaO85S6wqHf81Th9mqVo",
+      "name": "pur",
+      "value": "#690069"
+    },
+    {
+      "id": "2CSO2t2CylSxD4XCj0WPj",
+      "name": "fuc",
+      "value": "#aa00aa"
+    },
+    {
+      "id": "2aNsOHHF4pYf1SzMlwF5Y",
+      "name": "pow",
+      "value": "#0affff"
+    },
+    {
+      "id": "jwUVnyhEP84-3QtSP5Ssn",
+      "name": "lim",
+      "value": "#15df6b"
+    },
+    {
+      "id": "FaKluS62iKk2nyBZiqHEV",
+      "name": "Ora",
+      "value": "#ff5f1f"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "RNG/Cheatsheets/Security+ Cheatsheet.md",
+      "color": "nfdkU9KIJwes3pJeLjfQr"
+    },
+    {
+      "path": "RNG",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "SmashTheStack/Blowfish",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "bandit-creds-main",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "bandit-creds-main/Credentials Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "SmashTheStack/Blowfish/Blowfish Credentials Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "RNG/Burp Browser Fix.md",
+      "color": "FaKluS62iKk2nyBZiqHEV"
+    },
+    {
+      "path": "RNG/Cheatsheets",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "SmashTheStack",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "OverTheWire/Bandit",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "OverTheWire/Leviathan",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "OverTheWire/Krypton",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "OverTheWire/Natas",
+      "color": "CTaO85S6wqHf81Th9mqVo"
+    },
+    {
+      "path": "OverTheWire/Natas/Credentials Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "OverTheWire/Natas/README.md",
+      "color": "nfdkU9KIJwes3pJeLjfQr"
+    },
+    {
+      "path": "OverTheWire/Natas/Screenshots Natas",
+      "color": "FHQdnkoO1qzhCT8e_dkbI"
+    },
+    {
+      "path": "OverTheWire/Natas/Scripts",
+      "color": "FbeFGXW1LzKYwusDGPEjA"
+    },
+    {
+      "path": "OverTheWire/Natas/Natas Walkthrough",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "OverTheWire",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "OverTheWire/Bandit/Bandit Credentials Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "OverTheWire/Krypton/Krypton Walkthrough",
+      "color": "2CSO2t2CylSxD4XCj0WPj"
+    },
+    {
+      "path": "OverTheWire/Krypton/Screenshots Krypton",
+      "color": "FHQdnkoO1qzhCT8e_dkbI"
+    },
+    {
+      "path": "OverTheWire/Krypton/Krypton Credentianls Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "OverTheWire/Krypton/README.md",
+      "color": "nfdkU9KIJwes3pJeLjfQr"
+    },
+    {
+      "path": "OverTheWire/Leviathan/Leviathan Credentials Table.md",
+      "color": "qY_vBbl_RXCW86KBqklbx"
+    },
+    {
+      "path": "README.md",
+      "color": "nfdkU9KIJwes3pJeLjfQr"
+    }
+  ]
+}
