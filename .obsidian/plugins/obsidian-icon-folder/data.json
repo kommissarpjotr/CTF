@@ -49,5 +49,6 @@
   "OverTheWire/Krypton/Krypton Credentianls Table.md": "LiTable",
   "OverTheWire/Krypton/README.md": "LiTriangleAlert",
   "OverTheWire/Leviathan/Leviathan Credentials Table.md": "LiTable",
-  "README.md": "LiTriangleAlert"
+  "README.md": "LiTriangleAlert",
+  "SmashTheStack/README.md": "LiTriangleAlert"
 }

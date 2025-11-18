@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "OverTheWire/Krypton/Krypton Walkthrough/Krypton 2 → 3 Walkthrough.md",
+                "file": "SmashTheStack/README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,7 +40,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Krypton 2 → 3 Walkthrough"
+              "title": "README"
             }
           }
         ],
@@ -223,8 +223,9 @@
   },
   "active": "605f529c90e84568",
   "lastOpenFiles": [
-    "README.md",
     "OverTheWire/Krypton/Krypton Walkthrough/Krypton 2 → 3 Walkthrough.md",
+    "SmashTheStack/README.md",
+    "README.md",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 readme.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 folder.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 cd.png",

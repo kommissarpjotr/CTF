@@ -1,0 +1,1 @@
+The Smash the Stack Wargaming Network is an ethical hacking environment that simulates real-world software vulnerabilities using challenges, which we call wargames. Each wargame allows learners from various backgrounds to test their knowledge, skills, and abilities in reverse engineering, web app pen-testing, software exploitation, and much more.
