@@ -17,13 +17,13 @@ After using the ssh command the output should be something like this :
 
 ![[krypton1 ssh.png]]
 
-The type the password and hit enter. If you don't see anything being typed while pressing your keys it is by design that way don't worry. The password is being obfuscated for security reasons. 
+Then type the password and hit enter. If you don't see anything being typed while pressing your keys it is by design that way don't worry. The password is being obfuscated for security reasons. 
 
 After hitting enter more text should appear and you should get a `shell.` Just like so :
 
 ![[krypton1 shell.png]]
 
-Now `cd` in the /krypton directory and you should be able to see the levels after using `ls` :
+Now `cd` in the `/krypton` directory and you should be able to see the levels after using `ls` :
 
 ![[krypton1 cd.png]]
 

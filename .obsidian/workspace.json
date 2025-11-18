@@ -11,9 +11,21 @@
             "id": "0d8bccc8fb4ec872",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 main.png"
+              },
+              "icon": "lucide-image",
+              "title": "krypton2 main"
+            }
+          },
+          {
+            "id": "605f529c90e84568",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "OverTheWire/Krypton/Krypton Credentianls Table.md",
+                "file": "OverTheWire/Krypton/Krypton Walkthrough/Krypton 2 → 3 Walkthrough.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +40,38 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Krypton Credentianls Table"
+              "title": "Krypton 2 → 3 Walkthrough"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "14b3e408ee059ce1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f9a16d6417b08c0b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OverTheWire/Krypton/Krypton Walkthrough/Krypton 1 → 2 Walkthrough.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Krypton 1 → 2 Walkthrough"
             }
           }
         ]
@@ -178,24 +221,26 @@
       "markdown-table-editor:Open Markdown Table Editor": false
     }
   },
-  "active": "73c7dbf1c86436f5",
+  "active": "605f529c90e84568",
   "lastOpenFiles": [
     "README.md",
+    "OverTheWire/Krypton/Krypton Walkthrough/Krypton 2 → 3 Walkthrough.md",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 readme.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 folder.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 cd.png",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 shell.png",
     "OverTheWire/Krypton/Krypton Walkthrough/Krypton 1 → 2 Walkthrough.md",
-    "Unconfirmed 549523.crdownload",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures",
+    "OverTheWire/Krypton/Screenshots Krypton/Krypton 2 pictures/krypton2 main.png",
+    "OverTheWire/Krypton/Krypton Credentianls Table.md",
     "OverTheWire/Krypton/Krypton Walkthrough/Krypton 0 → 1 Walkthrough.md",
+    "Unconfirmed 549523.crdownload",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 main.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 readme.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 ls.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 cd.png",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 output.png",
-    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 input.png",
-    "Pasted image 20251105130902.png",
-    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 recipe.png",
-    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 cat krypton2.png",
     "Krypton 1 → 2.md",
-    "OverTheWire/Krypton/Krypton Credentianls Table.md",
-    "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures/krypton1 shell.png",
     "OverTheWire/Krypton/README.md",
     "OverTheWire/Natas/README.md",
     "OverTheWire/Krypton/Screenshots Krypton/Krypton 1 pictures",
@@ -208,7 +253,6 @@
     "OverTheWire/Leviathan/Leviathan Credentials Table.md",
     "OverTheWire/Leviathan",
     "OverTheWire/Natas/Screenshots Natas/Natas 9 pictures",
-    "OverTheWire/Natas/Screenshots Natas/Natas 8 pictures",
     "OverTheWire/Natas/Natas Walkthrough/Natas 9 → 10 Walkthrough.md",
     "OverTheWire/Natas/Natas Walkthrough/Natas 8 → 9 Walkthrough.md",
     "OverTheWire/Natas/Natas Walkthrough/Natas 7 → 8 Walkthrough.md",
@@ -223,8 +267,6 @@
     "OverTheWire/Natas/Natas Walkthrough/Natas 23 → 24 Walkthrough.md",
     "OverTheWire/Natas/Natas Walkthrough/Natas 22 → 23 Walkthrough.md",
     "OverTheWire/Natas/Natas Walkthrough/Natas 21 → 22 Walkthrough.md",
-    "OverTheWire/Natas/Natas Walkthrough/Natas 20 → 21 Walkthrough.md",
-    "OverTheWire/Natas/Natas Walkthrough/Natas 2 → 3 Walkthrough.md",
-    "OverTheWire/Natas/Natas Walkthrough/Natas 19 → 20 Walkthrough.md"
+    "OverTheWire/Natas/Natas Walkthrough/Natas 20 → 21 Walkthrough.md"
   ]
 }
