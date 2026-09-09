@@ -1,0 +1,1 @@
+hydra -l username -P wordlist.txt target http-form-post "/index.php:username=^USER^&password=^PASS^:F=Invalid credentials" 

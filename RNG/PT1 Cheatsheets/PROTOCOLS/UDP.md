@@ -1,0 +1,1 @@
+User Datagram Protocol (UDP) allows us to reach a specific process on this target host. UDP is a simple connectionless protocol that operates at the **transport layer** (look [[ISO OSI]] and [[TCP_IP]]), i.e., layer 4. Being connectionless means that it does not need to establish a connection. UDP does not even provide a mechanism to know that the packet has been delivered.

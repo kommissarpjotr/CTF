@@ -1,0 +1,8 @@
+Encapsulation refers to the process of every layer adding [[HEADERS]] (and sometimes a trailer) to the received unit of data and sending the “encapsulated” unit to the layer below.
+
+- **Application data**: It all starts when the user inputs the data they want to send into the application. For example, you write an email or an instant message and hit the send button. The application formats this data and starts sending it according to the application protocol used, using the layer below it, the transport layer.
+- **Transport protocol segment or datagram**: The transport layer, such as [[TCP]] or [[UDP]], adds the proper header information and creates the [[TCP]] **segment** (or [[UDP]] **datagram**). This segment is sent to the layer below it, the network layer.
+- **Network packet**: The network layer, i.e. the Internet layer, adds an IP header to the received [[TCP]] segment or [[UDP]] datagram. Then, this IP **packet** is sent to the layer below it, the data link layer.
+- **Data link frame**: The Ethernet or WiFi receives the IP packet and adds the proper [[HEADERS]] and trailer, creating a ==**frame**==.
+
+We start with application data. At the transport layer, we add a [[TCP]] or [[UDP]] header to create a **TCP segment** or **UDP datagram**. Again, at the network layer, we add the proper IP header to get an **IP packet** that can be routed over the Internet. Finally, we add the appropriate header and trailer to get a WiFi or Ethernet frame at the link layer.

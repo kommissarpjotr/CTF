@@ -1,0 +1,3 @@
+A **MAC (Media Access Control) address** is a **48-bit (12-hex-digit) unique hardware identifier** burned into a device's network interface controller (NIC) at manufacture (e.g. `00:1A:2B:3C:4D:5E`).  It works at the **data link layer** (look [[ISO OSI]] and [[TCP_IP]]) to identify devices within a local network segment (Ethernet, Wi-Fi, Bluetooth), unlike [[IP ADDRESSES]], which is logical and can change per network. 
+
+Whenever one host needs to communicate with another host on the same Ethernet or WiFi, it must send the IP packet within a data link layer frame. Although it knows the IP address of the target host, it needs to look up the target’s MAC address so the proper data link header can be created.

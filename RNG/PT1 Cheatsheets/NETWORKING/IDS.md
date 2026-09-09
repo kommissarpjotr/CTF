@@ -1,0 +1,3 @@
+**Intrusion Detection System (IDS)** inspects network packets for select behavioural patterns or specific content signatures. It raises an alert whenever a malicious rule is met. In addition to the IP and transport layer headers, an IDS would inspect the transport layer data and check whether it matches any malicious patterns.
+
+Dividing the packet into smaller packets is a common workaround. Using `nmap -f` will split the data to 8 byte packets and `-ff` into 16 byte data.
